@@ -17333,7 +17333,7 @@ function status(){
   if(c[0]==='P')return{s:'pro'};
   var d=d3(c.slice(1,4));if(d>=0&&t<=d&&last<=d+1&&t>=last-1)return{s:'trial',left:d-t+1,until:d};return{s:'expired'}}
  return{s:'none'}}
-function freeLeft(){try{return typeof trialLeft==='function'?trialLeft():0}catch(e){return 0}}
+function freeLeft(){return 0}
 function limit(){return(G.trial||60)*60}
 function usage(){return +ls(KU)||0}
 function graceOn(){var g=+ls('td_grace')||0;return g>0&&Date.now()-g<48*36e5}
@@ -17419,7 +17419,7 @@ var rr=setInterval(function(){if(typeof render!=='function'||typeof A==='undefin
  var r0=render;render=function(){var r=r0.apply(this,arguments);try{card()}catch(e){}return r}},300);
 function card(){var old=document.getElementById('td-gatecard');if(typeof ui==='undefined'||!ui.set||ui.sp!=='p5'){if(old)old.remove();return}if(old)return;
  var host=document.querySelector('#app .card');if(!host||!host.parentNode)return;var st=status(),t='';
- t=st.s==='pro'?'✓ '+T('برو — مفعّل','Pro — activé','Pro — active'):st.s==='trial'?(st.left>60?T('اشتراك سنوي — متبقي ','Abonnement annuel — reste ','Annual — left '):T('تجريبي — متبقي ','Essai — reste ','Trial — left '))+st.left+T(' يوم',' j',' d'):(freeLeft()>0?T('تجربة كاملة مجانية — متبقي ','Essai complet — reste ','Full trial — left ')+freeLeft()+T(' يوم',' j',' d'):T('النسخة المجانية (مزايا برو مقفلة)','Version gratuite (Pro verrouillé)','Free version (Pro locked)'));
+ t=st.s==='pro'?'✓ '+T('برو — مفعّل','Pro — activé','Pro — active'):st.s==='trial'?(st.left>60?T('اشتراك سنوي — متبقي ','Abonnement annuel — reste ','Annual — left '):T('تجريبي — متبقي ','Essai — reste ','Trial — left '))+st.left+T(' يوم',' j',' d'):(graceOn()?T('وضع مؤقت 48 ساعة — سجّل بريدك عند توفر الإنترنت','Mode temporaire 48 h — inscrivez-vous en ligne','Temporary 48h mode — register when online'):(needReg()?T('غير مسجّل — اضغط للتسجيل وبدء تجربة 7 أيام','Non inscrit — touchez pour démarrer l’essai de 7 jours','Not registered — tap to start a 7-day trial'):T('النسخة المجانية (مزايا برو مقفلة)','Version gratuite (Pro verrouillé)','Free version (Pro locked)')));
  var d=document.createElement('div');d.id='td-gatecard';d.className='card';d.style.marginTop='12px';
  d.innerHTML='<h3 style="margin:0 0 6px">🔑 '+T('الترخيص','Licence','License')+'</h3><div style="font-size:13.5px;margin-bottom:8px">'+t+'</div><button class="G" data-a="tdLic">🔑 '+T('طلب كود أو تفعيل','Demander / activer','Request / activate')+'</button>';
  host.parentNode.insertBefore(d,host.nextSibling)}
