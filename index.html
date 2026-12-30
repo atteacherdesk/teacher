@@ -17294,6 +17294,98 @@ var q=0;new MutationObserver(function(){if(q)return;q=1;requestAnimationFrame(fu
 window.__tdRkm={readFile:readFile,group:group};
 })();
 </script>
+<style id="td-skins-css">
+/* ===== Teacher Desk — تصاميم (skins): تغيّر المظهر فقط، لا منطق ولا بيانات ===== */
+html[data-skin] #app .card,html[data-skin] #app .row,html[data-skin] #app button,html[data-skin] nav#nv{transition:transform .16s cubic-bezier(.23,1,.32,1),box-shadow .2s ease,background-color .2s ease}
+@media (prefers-reduced-motion:no-preference){html[data-skin] #app button:active,html[data-skin] nav#nv button:active{transform:scale(.97)}}
+@media (prefers-reduced-motion:reduce){html[data-skin] *{transition:none!important;animation:none!important}}
+
+/* 1) زجاج — Glass */
+html[data-skin="glass"]:root:root:root:root:root:root:root body{background:radial-gradient(60% 45% at 8% 0%,color-mix(in srgb,var(--p) 42%,transparent),transparent 70%),radial-gradient(55% 40% at 100% 22%,color-mix(in srgb,var(--p2) 36%,transparent),transparent 70%),radial-gradient(50% 40% at 30% 100%,color-mix(in srgb,#ff6ad5 22%,transparent),transparent 70%),linear-gradient(180deg,color-mix(in srgb,var(--p) 8%,var(--bg)),var(--bg)) fixed!important}
+html[data-skin="glass"]:root:root:root:root:root:root:root body #app .card,html[data-skin="glass"]:root:root:root:root:root:root:root body #app .row,html[data-skin="glass"]:root:root:root:root:root:root:root body nav#nv{background:color-mix(in srgb,var(--c) 56%,transparent)!important;-webkit-backdrop-filter:blur(22px) saturate(1.7);backdrop-filter:blur(22px) saturate(1.7);border:1px solid rgba(255,255,255,.55)!important;border-radius:22px!important;box-shadow:0 10px 34px color-mix(in srgb,var(--p) 16%,transparent),inset 0 1px 0 rgba(255,255,255,.6)!important}
+html[data-skin="glass"][data-tdm="d"]:root:root:root:root:root:root:root body #app .card,html[data-skin="glass"][data-tdm="d"]:root:root:root:root:root:root:root body #app .row,html[data-skin="glass"][data-tdm="d"]:root:root:root:root:root:root:root body nav#nv{border-color:rgba(255,255,255,.13)!important;box-shadow:0 10px 34px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.1)!important}
+html[data-skin="glass"]:root:root:root:root:root:root:root body #app .row{border-radius:18px!important}
+html[data-skin="glass"]:root:root:root:root:root:root:root body #app button:not(.on):not([class*="primary"]){background:color-mix(in srgb,var(--c) 52%,transparent)!important;border:1px solid rgba(255,255,255,.5)!important;border-radius:16px!important}
+html[data-skin="glass"]:root:root:root:root:root:root:root body #app .hero{background:linear-gradient(135deg,color-mix(in srgb,var(--p) 88%,#fff),var(--p2))!important;border-radius:26px!important;box-shadow:0 18px 44px color-mix(in srgb,var(--p) 40%,transparent),inset 0 1px 0 rgba(255,255,255,.45)!important}
+
+/* 2) ورق — Paper (هادئ، مسطّح، خطوط رفيعة) */
+html[data-skin="paper"]:root:root:root:root:root:root:root body{background:var(--bg)!important}
+html[data-skin="paper"]:root:root:root:root:root:root:root body #app .card,html[data-skin="paper"]:root:root:root:root:root:root:root body #app .row,html[data-skin="paper"]:root:root:root:root:root:root:root body nav#nv{background:var(--c)!important;border:1px solid var(--line)!important;border-radius:10px!important;box-shadow:none!important;-webkit-backdrop-filter:none;backdrop-filter:none}
+html[data-skin="paper"]:root:root:root:root:root:root:root body #app button:not(.on):not([class*="primary"]){background:transparent!important;border:1px solid var(--line)!important;border-radius:8px!important;box-shadow:none!important}
+html[data-skin="paper"]:root:root:root:root:root:root:root body #app h1,html[data-skin="paper"]:root:root:root:root:root:root:root body #app h2,html[data-skin="paper"]:root:root:root:root:root:root:root body #app h3{letter-spacing:-.01em;font-weight:800}
+html[data-skin="paper"]:root:root:root:root:root:root:root body #app .hero{background:var(--p)!important;border-radius:12px!important;box-shadow:none!important}
+html[data-skin="paper"]:root:root:root:root:root:root:root body #app .card{padding-block:14px}
+
+/* 3) ناعم — Soft (بروز ناعم) */
+html[data-skin="soft"]{--sk:color-mix(in srgb,var(--bg) 88%,var(--p) 12%);--skl:rgba(255,255,255,.85);--skd:color-mix(in srgb,var(--p) 22%,rgba(20,30,50,.28))}
+html[data-skin="soft"][data-tdm="d"]{--skl:rgba(255,255,255,.05);--skd:rgba(0,0,0,.55)}
+html[data-skin="soft"]:root:root:root:root:root:root:root body{background:var(--sk)!important}
+html[data-skin="soft"]:root:root:root:root:root:root:root body #app .card,html[data-skin="soft"]:root:root:root:root:root:root:root body #app .row,html[data-skin="soft"]:root:root:root:root:root:root:root body nav#nv{background:var(--sk)!important;border:0!important;border-radius:26px!important;box-shadow:9px 9px 20px var(--skd),-9px -9px 20px var(--skl)!important;-webkit-backdrop-filter:none;backdrop-filter:none}
+html[data-skin="soft"]:root:root:root:root:root:root:root body #app .row{border-radius:20px!important;box-shadow:6px 6px 14px var(--skd),-6px -6px 14px var(--skl)!important}
+html[data-skin="soft"]:root:root:root:root:root:root:root body #app button:not(.on):not([class*="primary"]){background:var(--sk)!important;border:0!important;border-radius:18px!important;box-shadow:5px 5px 11px var(--skd),-5px -5px 11px var(--skl)!important}
+html[data-skin="soft"]:root:root:root:root:root:root:root body #app button:not(.on):active{box-shadow:inset 4px 4px 9px var(--skd),inset -4px -4px 9px var(--skl)!important}
+html[data-skin="soft"]:root:root:root:root:root:root:root body #app input,html[data-skin="soft"]:root:root:root:root:root:root:root body #app select,html[data-skin="soft"]:root:root:root:root:root:root:root body #app textarea{background:var(--sk)!important;border:0!important;border-radius:16px!important;box-shadow:inset 4px 4px 9px var(--skd),inset -4px -4px 9px var(--skl)!important}
+html[data-skin="soft"]:root:root:root:root:root:root:root body #app .hero{border-radius:28px!important}
+
+/* 4) شفق — Aurora (ليلي متوهّج) */
+html[data-skin="aurora"]{--bg:#070b1a!important;--c:#121936!important;--ink:#eaf0ff!important;--mut:#9eaad0!important;--line:rgba(255,255,255,.14)!important;--pt:#fff!important;color-scheme:dark}
+html[data-skin="aurora"]:root:root:root:root:root:root:root body{color:#eaf0ff;background:radial-gradient(60% 40% at 0% 0%,rgba(124,92,255,.55),transparent 70%),radial-gradient(55% 40% at 100% 10%,rgba(0,214,255,.38),transparent 70%),radial-gradient(60% 45% at 50% 100%,rgba(255,80,170,.32),transparent 70%),#070b1a fixed!important}
+html[data-skin="aurora"]:root:root:root:root:root:root:root body #app .card,html[data-skin="aurora"]:root:root:root:root:root:root:root body #app .row,html[data-skin="aurora"]:root:root:root:root:root:root:root body nav#nv{background:linear-gradient(145deg,rgba(255,255,255,.10),rgba(255,255,255,.04))!important;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.14)!important;border-radius:22px!important;color:#eaf0ff!important;box-shadow:0 12px 40px rgba(0,0,0,.45),0 0 0 1px rgba(124,92,255,.12)!important}
+html[data-skin="aurora"]:root:root:root:root:root:root:root body #app *{border-color:rgba(255,255,255,.13)}
+html[data-skin="aurora"]:root:root:root:root:root:root:root body #app .card *:not(button):not(.on):not(svg):not(path){color:inherit}
+html[data-skin="aurora"]:root:root:root:root:root:root:root body #app button:not(.on):not([class*="primary"]){background:rgba(255,255,255,.08)!important;color:#eaf0ff!important;border:1px solid rgba(255,255,255,.16)!important;border-radius:16px!important}
+html[data-skin="aurora"]:root:root:root:root:root:root:root body #app input,html[data-skin="aurora"]:root:root:root:root:root:root:root body #app select,html[data-skin="aurora"]:root:root:root:root:root:root:root body #app textarea{background:rgba(255,255,255,.07)!important;color:#fff!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:14px!important}
+html[data-skin="aurora"]:root:root:root:root:root:root:root body #app .on{background:linear-gradient(135deg,#7c5cff,#00c8ff)!important;color:#fff!important;border-color:transparent!important;box-shadow:0 6px 22px rgba(124,92,255,.5)!important}
+html[data-skin="aurora"]:root:root:root:root:root:root:root body #app .hero{background:linear-gradient(135deg,#7c5cff,#ff4fa8)!important;box-shadow:0 18px 50px rgba(124,92,255,.55)!important;border-radius:26px!important}
+
+html[data-skin="aurora"]:root:root:root:root:root:root:root body #app h1,html[data-skin="aurora"]:root:root:root:root:root:root:root body #app h2,html[data-skin="aurora"]:root:root:root:root:root:root:root body #app h3,html[data-skin="aurora"]:root:root:root:root:root:root:root body #app .card strong{color:#cfe0ff!important}
+
+/* 5) جريء — Bold (حواف سميكة وظلال صلبة) */
+html[data-skin="bold"]{--bd:#14141c}
+html[data-skin="bold"][data-tdm="d"]{--bd:#f3f3f7}
+html[data-skin="bold"]:root:root:root:root:root:root:root body{background:radial-gradient(color-mix(in srgb,var(--bd) 22%,transparent) 1.2px,transparent 1.4px) 0 0/16px 16px,color-mix(in srgb,var(--p) 12%,var(--bg))!important}
+html[data-skin="bold"]:root:root:root:root:root:root:root body #app .card,html[data-skin="bold"]:root:root:root:root:root:root:root body #app .row,html[data-skin="bold"]:root:root:root:root:root:root:root body nav#nv{background:var(--c)!important;border:2.5px solid var(--bd)!important;border-radius:14px!important;box-shadow:5px 5px 0 var(--bd)!important;-webkit-backdrop-filter:none;backdrop-filter:none}
+html[data-skin="bold"]:root:root:root:root:root:root:root body #app .row{box-shadow:3px 3px 0 var(--bd)!important;border-width:2px!important}
+html[data-skin="bold"]:root:root:root:root:root:root:root body #app button:not(.on):not([class*="primary"]){background:var(--c)!important;border:2px solid var(--bd)!important;border-radius:12px!important;box-shadow:3px 3px 0 var(--bd)!important;font-weight:800}
+html[data-skin="bold"]:root:root:root:root:root:root:root body #app button:active{transform:translate(2px,2px)!important;box-shadow:1px 1px 0 var(--bd)!important}
+html[data-skin="bold"]:root:root:root:root:root:root:root body #app .on{border:2px solid var(--bd)!important;box-shadow:3px 3px 0 var(--bd)!important}
+html[data-skin="bold"]:root:root:root:root:root:root:root body #app input,html[data-skin="bold"]:root:root:root:root:root:root:root body #app select,html[data-skin="bold"]:root:root:root:root:root:root:root body #app textarea{border:2px solid var(--bd)!important;border-radius:10px!important}
+html[data-skin="bold"]:root:root:root:root:root:root:root body #app .hero{background:var(--p)!important;border:2.5px solid var(--bd)!important;box-shadow:6px 6px 0 var(--bd)!important;border-radius:16px!important}
+
+/* منتقي التصاميم */
+#td-skinpick h3{margin:0 0 10px}
+#td-skinpick .sk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+#td-skinpick .sk{display:flex;flex-direction:column;align-items:center;gap:6px;padding:8px 4px;border-radius:14px;border:2px solid transparent;background:transparent;font-weight:700;font-size:12px;min-height:44px;cursor:pointer}
+#td-skinpick .sk.on{border-color:var(--p)!important}
+#td-skinpick .sk i{display:block;width:100%;height:46px;border-radius:10px;border:1px solid rgba(0,0,0,.12)}
+</style>
+<script id="td-skins-js">
+(function(){
+var SK=[['','الافتراضي','Défaut','Default','linear-gradient(135deg,#eef3f8,#dfe8f2)'],
+['glass','زجاج','Verre','Glass','linear-gradient(135deg,#8ab4ff,#d9a6ff 60%,#ffb3d9)'],
+['paper','ورق','Papier','Paper','#fbfaf7;box-shadow:inset 0 0 0 1px #d8d4c8'],
+['soft','ناعم','Doux','Soft','linear-gradient(145deg,#e6ebf2,#fff);box-shadow:4px 4px 9px #c3cad6,-4px -4px 9px #fff'],
+['aurora','شفق','Aurore','Aurora','linear-gradient(135deg,#7c5cff,#00c8ff 55%,#ff4fa8)'],
+['bold','جريء','Audacieux','Bold','#ffd84d;border:2.5px solid #14141c;box-shadow:3px 3px 0 #14141c']];
+var H=document.documentElement;
+function T(a,f,e){return (typeof T3==='function')?T3(a,f,e):a}
+function mode(){try{H.setAttribute('data-tdm',(window.S&&S.dark)?'d':'l')}catch(e){}}
+function set(v){if(v)H.setAttribute('data-skin',v);else H.removeAttribute('data-skin');try{localStorage.setItem('td_skin',v||'')}catch(e){}mode();paint()}
+try{var v0=localStorage.getItem('td_skin');if(v0)H.setAttribute('data-skin',v0)}catch(e){}
+mode();
+function paint(){var c=document.getElementById('td-skinpick');if(!c)return;var cur=H.getAttribute('data-skin')||'';c.querySelectorAll('.sk').forEach(function(b){b.classList.toggle('on',b.dataset.v===cur);var l=b.dataset.v&&!pro();var t=b.lastChild;if(t&&t.nodeType===3){t.nodeValue=t.nodeValue.replace(/^🔒 /,'');if(l)t.nodeValue='🔒 '+t.nodeValue}})}
+function pro(){try{return typeof isPro==='function'?!!isPro():true}catch(e){return true}}
+function enforce(){if(H.getAttribute('data-skin')&&!pro()){H.removeAttribute('data-skin');paint()}}
+function inject(){mode();enforce();var n=document.querySelector('#app .tdnavset');if(!n||document.getElementById('td-skinpick'))return;
+var d=document.createElement('div');d.className='card';d.id='td-skinpick';
+d.innerHTML='<h3>🎨 '+T('التصميم','Style','Design')+'</h3><div class="sk-grid">'+SK.map(function(s){return '<button type="button" class="sk" data-a="tdSkin" data-v="'+s[0]+'"><i style="background:'+s[4]+'"></i>'+(s[0]&&!pro()?'🔒 ':'')+T(s[1],s[2],s[3])+'</button>'}).join('')+'</div>';
+n.parentNode.insertBefore(d,n);paint()}
+setInterval(function(){try{paint()}catch(e){}},1500);
+var ai=setInterval(function(){if(typeof A==='undefined')return;clearInterval(ai);A.tdSkin=function(ds){var v=ds.v||'';if(v&&!pro()){try{toast(T('التصاميم الجديدة لنسخة برو فقط','Styles réservés à la version Pro','Styles are Pro only'))}catch(e){}try{if(A.tdLic)A.tdLic()}catch(e){}return}set(v)}},300);
+var q=0;new MutationObserver(function(){if(q)return;q=1;requestAnimationFrame(function(){q=0;try{inject()}catch(e){}})}).observe(document.documentElement,{childList:true,subtree:true});
+window.__tdSkin={set:set};
+})();
+</script>
 <script id="td-gate-js">function tdSha256(s){var u=unescape(encodeURIComponent(s)),i,j,w=[],l=u.length,K=[],H=[1779033703,3144134277,1013904242,2773480762,1359893119,2600822924,528734635,1541459225],p=2,n=0;
 function R(x,c){return(x>>>c)|(x<<(32-c))}
 while(n<64){var pr=1;for(i=2;i*i<=p;i++)if(p%i===0){pr=0;break}if(pr){K[n]=(Math.pow(p,1/3)%1)*4294967296|0;n++}p++}
